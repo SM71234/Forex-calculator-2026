@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forex Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-900 text-white min-h-screen flex items-center justify-center">
+
+<div class="bg-slate-800 p-8 rounded-xl w-full max-w-4xl">
+
+<h1 class="text-3xl font-bold text-center mb-6 bg-gradient-to-r from-[#874869] via-[#a05366] to-[#b65d60] bg-clip-text text-transparent">
+Rotex Formula Calculator
+</h1>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+<!-- INPUTS -->
+<div>
+<h2 class="text-xl mb-4">Trade Inputs</h2>
+
+<select id="type" class="w-full mb-3 p-2 bg-slate-700 rounded">
+<option value="buy">Buy</option>
+<option value="sell">Sell</option>
+</select>
+
+<input id="entry" placeholder="Entry Price" class="w-full mb-3 p-2 bg-slate-700 rounded">
+<input id="exit" placeholder="Exit Price" class="w-full mb-3 p-2 bg-slate-700 rounded">
+<input id="lot" placeholder="Lot Size" class="w-full mb-3 p-2 bg-slate-700 rounded">
+<input id="leverage" placeholder="Leverage (100)" class="w-full mb-3 p-2 bg-slate-700 rounded">
+
+<input id="bid" placeholder="Bid Price" class="w-full mb-3 p-2 bg-slate-700 rounded">
+<input id="ask" placeholder="Ask Price" class="w-full mb-3 p-2 bg-slate-700 rounded">
+
+</div>
+
+<!-- RESULTS -->
+<div>
+<h2 class="text-xl mb-4">Results</h2>
+
+<div class="bg-slate-700 p-4 rounded mb-3">
+Pips: <span id="pips">0</span>
+</div>
+
+<div class="bg-slate-700 p-4 rounded mb-3">
+Profit / Loss: $<span id="profit">0</span>
+</div>
+
+<div class="bg-slate-700 p-4 rounded mb-3">
+Margin Required: $<span id="margin">0</span>
+</div>
+
+<div class="bg-slate-700 p-4 rounded">
+Spread Cost: $<span id="spread">0</span>
+</div>
+
+</div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
